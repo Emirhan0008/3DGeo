@@ -1031,7 +1031,49 @@ Harita döşemeleri tema dışıydı. Çözüm: `[data-map-style] .maplibregl-ca
 - [x] İmza anahtarı üretildi
 - [x] assetlinks güncellendi, siteye deploy edildi
 - [x] Gizlilik politikası yayında
-- [ ] Play Console: uygulama oluşturma + 10 beyan (tarayıcı)
+- [x] Play Console: uygulama oluşturma + 10 beyan (tarayıcı)
 - [ ] Kapalı test (kişisel hesap → 12 tester × 14 gün)
+
+---
+
+## 2026-12-01 — Kapalı test kanalı kurulumu, TWA imza doğrulaması ve incelemeye gönderim
+
+### 1. Play App Signing parmak izi bulundu
+Play, yüklediğimiz AAB'yi **kendi anahtarıyla yeniden imzalıyor**; yükleme anahtarının
+parmak izi TWA'da adres çubuğunu kaldırmaya yetmiyor. Konsoldaki `app-integrity`
+sayfası `protect-with-play`'e yönlendiriyor ve izi göstermiyor. Çözüm CLI'dan:
+
+```
+gplay generated-apks list --package com.emirhan008.cografya3d --version-code 1
+→ generatedApks[0].certificateSha256Hash
+```
+`31:CC:0D:59:...:0C:44` — indirilen evrensel APK'da `apksigner verify --print-certs`
+ile doğrulandı (`CN=Android, O=Google Inc.` = Play App Signing). `assetlinks.json`'a
+**her iki** parmak izi (Play + yükleme) eklendi, GitHub push'u Vercel deploy'unu
+tetikledi, canlı JSON'da `31:CC:0D` doğrulandı.
+
+### 2. TWA emülatörde doğrulandı
+`Pixel_9_API_35` AVD'ye Play'in ürettiği APK kuruldu, uygulama **adres çubuğu
+olmadan** açıldı — Digital Asset Links çalışıyor. LauncherActivity adı
+`<pkg>/.LauncherActivity` değil,
+`com.google.androidbrowserhelper.trusted.LauncherActivity`.
+
+### 3. Kapalı test kanalı (Alpha) 4/4
+- Ülke: Türkiye (ülke seçici ayrı bir tam sayfa tablo, `Ara` kutusu + `mat-checkbox`)
+- Test kullanıcıları: "3D Cografya Dahili Test" e-posta listesi
+- Sürüm: CLI ile `--status draft` (draft app'te `completed` reddediliyor)
+- versionCode 1 zaten kullanıldığı için **2 / 1.0.1** olarak yeniden derlendi
+- Sürüm notları Play'in beklediği biçimde (`<tr-TR>` ve metin AYRI satırlarda)
+- "Sürümü önizleyin ve onaylayın" → "Kaydet" → yayınlama özeti
+
+### 4. İncelemeye gönderildi
+"13 değişikliği incelemeye gönder" → onay diyaloğu → durum
+**"Değişiklikleriniz şu anda inceleniyor."** İnceleme genellikle 7 gün içinde.
+
+### 5. Skill güncellemeleri
+Bu oturumda çıkan 10 hata/çözüm `gplay-web-console-automation` ve
+`gplay-parallel-publish-system` skill'lerine işlendi (TWA imzası, draft app
+kısıtı, versionCode tekrar kullanımı, release notes etiket biçimi, Angular
+textarea/`<` sorunu, ülke seçici tablosu, apksigner parametre tuzağı).
 
 
