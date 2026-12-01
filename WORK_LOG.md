@@ -1076,4 +1076,42 @@ Bu oturumda çıkan 10 hata/çözüm `gplay-web-console-automation` ve
 kısıtı, versionCode tekrar kullanımı, release notes etiket biçimi, Angular
 textarea/`<` sorunu, ülke seçici tablosu, apksigner parametre tuzağı).
 
+---
+
+## 2026-12-02 — Dahili + kapalı test aynı anda, incelemesiz kurulum bağlantısı
+
+### 1. İki kanal paralel çalışıyor (kanıt)
+`gplay tracks get` ile yan yana doğrulandı:
+- `internal` → 1.0.0 / versionCode 1 / `completed`
+- `alpha` (kapalı test) → 1.0.1 / versionCode 2 / `completed` + sürüm notları
+
+Dahili test inceleme beklemez, anında yayında; kapalı test ise 12 tester × 14
+gün üretim sayacını başlatan kanal. Biri diğerini engellemiyor.
+
+### 2. Incelemesiz kurulum bağlantısı (internal app sharing)
+Alpha incelemede beklerken cihazda test edebilmek için AAB'yi internal app
+sharing'e yükledim:
+
+```
+gplay internal-sharing upload-bundle --package com.emirhan008.cografya3d --file <aab>
+```
+→ `downloadUrl` + `sha256` döndü. Bu yol **versionCode harcamıyor**, kanal
+gerektirmiyor, inceleme beklemiyor.
+
+### 3. Üçüncü imza sertifikası (yeni bulgu)
+Internal app sharing paketi **kendi anahtarıyla** yeniden imzalıyor:
+`7E:18:98:AF:9C:...:B3:78` — ne yükleme anahtarı ne de Play App Signing.
+Bu iz `assetlinks.json`'a eklendi (geliştirici hesabı başına sabit), GitHub
+push'u ile deploy edildi, canlıda doğrulandı. Artık üç iz de yayında:
+
+| Kaynak | SHA-256 |
+|---|---|
+| Play App Signing | `31:CC:0D:59:...` |
+| Yükleme anahtarı | `65:F3:6E:3E:...` |
+| Internal app sharing | `7E:18:98:AF:...` |
+
+### 4. API sınırı notu
+`gplay testers get` e-posta listesi bağlı olsa bile `{}` dönüyor — API yalnız
+`googleGroups` alanını açıyor; e-posta listeleri sadece konsolda görünüyor.
+
 
