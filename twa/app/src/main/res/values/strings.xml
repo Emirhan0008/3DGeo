@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">3D Coğrafya</string>
+    <string name="asset_statements" translatable="false">[{&quot;relation&quot;:[&quot;delegate_permission/common.handle_all_urls&quot;],&quot;target&quot;:{&quot;namespace&quot;:&quot;android_app&quot;,&quot;package_name&quot;:&quot;com.emirhan008.cografya3d&quot;,&quot;sha256_cert_fingerprints&quot;:[&quot;65:F3:6E:3E:EE:A3:D1:BC:63:1C:32:13:4B:CB:63:42:19:C2:39:F6:06:6D:91:4F:A9:A2:2E:0B:4C:9D:69:C5&quot;]}}]</string>
+</resources>

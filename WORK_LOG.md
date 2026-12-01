@@ -986,6 +986,52 @@ Harita döşemeleri tema dışıydı. Çözüm: `[data-map-style] .maplibregl-ca
 - **Test ve Doğrulama**:
   - `lint_applet` ve `compile_applet` ile doğrulandı.
 
+---
 
+## 🔷 [2026-12-01] - Google Play Yayını: TWA Sarmalayıcı, İmza, Mağaza Varlıkları, Gizlilik Politikası
+
+- **Geliştirici**: AI Agent (OpenCode)
+- **Kullanıcı Talebi**: "3dgeoyu google playde yayınlayalım"
+
+### Ne Değişti
+
+**1. TWA (Trusted Web Activity) Android projesi — `twa/`**
+- `com.emirhan008.cografya3d` paketi, `minSdk 23` / `targetSdk 36` / `versionCode 1`
+- `com.google.androidbrowserhelper:androidbrowserhelper:2.5.0` ile `LauncherActivity`
+- Başlangıç URL'i: `https://3d-cografya.vercel.app/?utm_source=twa`
+- `autoVerify` intent-filter + `asset_statements` (assetlinks doğrulaması için)
+- `android:allowBackup="false"` (preflight uyarısı kapatıldı)
+- İkonlar kaynak `public/icons/icon-512.png`'den 5 yoğunlukta üretildi, splash 192px
+- AAB: `twa/app/build/outputs/bundle/release/app-release.aab` (463 KB)
+- `gplay preflight`: **0 hata**, kalan 1 bilgi düzeyi uyarı (AGP `app-metadata.properties` artefaktı — zararsız)
+
+**2. Yayın imza anahtarı**
+- `twa/signing/3dgeo-release.jks` (RSA 4096, 10.000 gün) + `keystore.properties`
+- SHA-256: `65:F3:6E:3E:EE:A3:D1:BC:63:1C:32:13:4B:CB:63:42:19:C2:39:F6:06:6D:91:4F:A9:A2:2E:0B:4C:9D:69:C5`
+- ⚠️ `signing/` klasörü `.gitignore` içinde — **yedeklenmeli**, kaybedilirse uygulama güncellenemez
+
+**3. `.well-known/assetlinks.json`**
+- Eski anahtarın parmak izi korundu, yeni anahtarınki eklendi (iki parmak izi birlikte)
+
+**4. Gizlilik politikası sayfası — `app/gizlilik/page.tsx`**
+- Play Console'un zorunlu tuttuğu gizlilik politikası URL'i: `https://3d-cografya.vercel.app/gizlilik`
+- Veri kategorileri, üçüncü taraflar (Firebase, Gemini, Vercel, CARTO), silme hakkı, çocukların gizliliği
+- `npx eslint app/gizlilik/page.tsx` temiz; `next build` içinde statik sayfa olarak üretildi
+
+**5. Mağaza metinleri — `store-metadata/tr-TR/`**
+- `title.txt` (24 karakter), `short_description.txt` (52 karakter), `full_description.txt` (~2.700 karakter)
+- Tümü UTF-8, Play sınırları içinde
+
+**6. Mağaza görselleri — `store-graphics/`**
+- `icon-512.png`, `feature-graphic-1024x500.png` (tam ölçü), telefon ekran görüntüleri (1080×1920)
+- `shoot.js`: bağımlılıksız CDP sürücüsü — Brave'i ayrı profil + headless başlatıp mobil emülasyonda görüntü alır
+
+### Yayın Durumu
+- [x] AAB derlendi ve preflight temiz
+- [x] İmza anahtarı üretildi
+- [x] assetlinks güncellendi, siteye deploy edildi
+- [x] Gizlilik politikası yayında
+- [ ] Play Console: uygulama oluşturma + 10 beyan (tarayıcı)
+- [ ] Kapalı test (kişisel hesap → 12 tester × 14 gün)
 
 

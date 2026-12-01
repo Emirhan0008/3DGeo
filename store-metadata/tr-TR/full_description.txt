@@ -1,0 +1,43 @@
+KPSS coğrafyayı düz bir kitap sayfasından değil, Türkiye haritasının üzerinden çalış.
+
+3D Coğrafya, KPSS coğrafya konularını interaktif Türkiye haritası üzerinde öğretir. Dağ sıralarını, ovaları, platoları, akarsu havzalarını ve maden yataklarını haritayı yakınlaştırarak ve katmanları açıp kapatarak çalışırsın. Ezberlemek yerine konumu görürsün.
+
+NELER VAR?
+
+▶ TOPOĞRAFYA HARİTASI
+Türkiye'nin yükselti basamakları, kabartma gölgeleri ve topoğrafik dokusu üzerinde çalışırsın. Haritayı istediğin kadar yakınlaştırabilir, bölge bölge inceleyebilirsin.
+
+▶ KATMAN KATMAN ÇALIŞMA
+Dağlar, ovalar, platolar, akarsular, göller, madenler, geçitler ve sınır kapıları ayrı katmanlar hâlinde açılıp kapanır. Tek bir konuya odaklanmak için diğer katmanları kapatman yeterli.
+
+▶ HARİTA TESTİ
+Harita üzerinde işaretlenen noktayı tanıman istenir. Yanlış bildiğin nokta doğrudan hata defterine düşer. ÖSYM'nin harita sorularında en çok karıştırılan yerler üzerinde çalışırsın.
+
+▶ KPSS SORU BANKASI
+Konu bazlı coğrafya soruları, açıklamalı çözümlerle. Türkiye'nin dağları, ovaları, iklimi, nüfusu, ekonomisi ve ulaşımı ayrı ayrı test edilir.
+
+▶ AKILLI HATA DEFTERİ
+Yanlış yaptığın her soru ve nokta otomatik olarak hata defterine eklenir. Bir soru, yanlış sayısı + 2 defa doğru cevaplanana kadar defterden çıkmaz. Zayıf olduğun konu sen fark etmeden ortaya çıkar.
+
+▶ CANLI DÜELLO
+Arkadaşınla veya rastgele rakiplerle aynı soruları aynı anda cevaplarsın. Oda kodu oluştur, paylaş, yarışmaya başla. Gerçek zamanlı skor takibi vardır.
+
+▶ EZBER MODÜLÜ
+Kalıcı olarak ezberlenmesi gereken listeler (dağ sıraları, delta ovaları, geçitler, demiryolu olmayan iller) kodlamalarla birlikte verilir.
+
+▶ İSTATİSTİK VE SIRALAMA
+Hangi konuda güçlü, hangisinde zayıf olduğunu grafiklerle görürsün. Rumuz seçip genel sıralamaya katılabilirsin.
+
+KİMLER İÇİN?
+• KPSS Lisans, Ön Lisans ve Ortaöğretim adayları
+• Coğrafya harita sorularında zorlananlar
+• Konumu ezberlemek yerine görmek isteyenler
+• Öğretmenler ve dershaneler (sınıfta tahtada açmak için)
+
+İZİNLER VE VERİLER
+Uygulama konum, kişi listesi, kamera veya mikrofon izni istemez. Reklam ağı yoktur, davranışsal izleme yapılmaz. İlerlemen cihazında tutulur; sıralamaya katılmadığın sürece sunucuya profil verisi gönderilmez.
+
+ÖNEMLİ NOT
+3D Coğrafya bağımsız bir eğitim uygulamasıdır. ÖSYM veya herhangi bir resmî kurumla bağlantılı değildir. Sorular ve içerik KPSS müfredatı esas alınarak hazırlanmıştır.
+
+Gizlilik politikası: https://3d-cografya.vercel.app/gizlilik
