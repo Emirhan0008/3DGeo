@@ -1114,4 +1114,43 @@ push'u ile deploy edildi, canlıda doğrulandı. Artık üç iz de yayında:
 `gplay testers get` e-posta listesi bağlı olsa bile `{}` dönüyor — API yalnız
 `googleGroups` alanını açıyor; e-posta listeleri sadece konsolda görünüyor.
 
+---
+
+## 2026-12-02 (devam) — İnceleme geçti, iki kanal canlı, tester kaydı bekleniyor
+
+### 1. İnceleme sonucu: GEÇTİ
+Ana sayfadaki "Yayınlama gönderimleri → 1 tane reddedildi" ve "Politika görevleri
+→ 1 sorun" uyarıları **başka bir uygulamaya** ait:
+`com.ilackontrol.app` (İlaç Kontrol — Doz Hatırlatıcı), 21 Eki 2026.
+Bu uygulamanın `policy-center` sayfası "Sorun bulunmadı" diyor.
+
+### 2. İki kanal da canlı (konsoldan doğrulandı)
+| Kanal | Sürüm | Yayına giriş | Durum |
+|---|---|---|---|
+| Dahili test | 1.0.0 (vc 1) | 1 Ara 11:21 | Etkin — "Dahili test kullanıcıları tarafından kullanılabilir" |
+| Kapalı test – Alpha | 1.0.1 (vc 2) | 1 Ara 13:01 | Etkin — "Belirli test kullanıcıları tarafından kullanılabilir", 1 ülke |
+
+Katılım bağlantıları:
+- Dahili: `https://play.google.com/apps/internaltest/4699212118893711275`
+- Kapalı test: `https://play.google.com/apps/testing/com.emirhan008.cografya3d`
+
+### 3. Tester listeleri
+- Dahili test kanalı: **iki liste de işaretli** → "3D Cografya Dahili Test" (1)
+  ve "Testerlar" (4) = 5 e-posta, 4 tekil.
+- Kapalı test kanalı: yalnız "3D Cografya Dahili Test" (1) işaretliydi →
+  **"Testerlar" (4) da eklendi**, değişiklik incelemeye gönderildi.
+- "Testerlar" içeriği: alekseydanilov1826@, emirhan0008@, ruhigulyilmaz73@,
+  v.s.f.y.l.m.z.1969@ (gmail).
+
+### 4. Kalan gerçek engel: tester KAYDI
+Kontrol paneli hâlâ **"An itibarıyla 0 test kullanıcısı kayıtlı"** diyor.
+Listede e-posta bulunması yetmiyor: tester'ın katılım bağlantısını açıp
+**"Test kullanıcısı ol"** demesi gerekiyor. 12 kişi × 14 gün sayacı bu andan
+itibaren başlar. Elimizde 4 tekil adres var → en az 8 yeni adres gerekiyor.
+
+### 5. Ayrı bir hesap uyarısı (bizim uygulamaya değil, hesaba ait)
+"Satıcı statünüzü beyan edin — Şubat 2027'ye kadar. Beyan edilmezse geliştirici
+profili ve uygulamalar dünya genelinde kaldırılır." Bu, AB DSA satıcı/şirket
+beyanı; politika kapısı olduğu için kullanıcıya bırakıldı.
+
 
