@@ -9,3 +9,6 @@ coverage/
 tsconfig.tsbuildinfo
 
 .tmp/
+
+# Playwright MCP gecici ciktilari
+.playwright-mcp/

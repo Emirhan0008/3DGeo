@@ -67,5 +67,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly',
       priority: 0.7,
     },
+    {
+      url: `${baseUrl}/hesap-sil`,
+      lastModified: new Date('2026-12-01'),
+      changeFrequency: 'yearly',
+      priority: 0.3,
+    },
   ];
 }
