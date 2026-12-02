@@ -1153,4 +1153,19 @@ itibaren başlar. Elimizde 4 tekil adres var → en az 8 yeni adres gerekiyor.
 profili ve uygulamalar dünya genelinde kaldırılır." Bu, AB DSA satıcı/şirket
 beyanı; politika kapısı olduğu için kullanıcıya bırakıldı.
 
+**Karar (2 Ara 2026): ertelendi.** Kullanıcı ileride uygulamalarından reklam/gelir
+elde etmeyi planlıyor. Google'ın tacir ölçütleri arasında "ücret alıyorsanız
+**ya da almayı planlıyorsanız**" ifadesi var — bu yüzden para kazanma başladığında
+beyan **tacir** olmalı.
+
+Beyan akışı göndermeden sonuna kadar incelendi, tacir seçilirse herkese açık
+gösterilecekler: satıcı durumu, geliştirici e-postası, yasal ad
+(EMİRHAN YILMAZ), **ev adresi** (Kurtuluş Mah. Altun Sk. No:19 İç Kapı No:4,
+Gürsu/Bursa 16580) ve **SMS ile doğrulanmış telefon**. "Tacir değil" seçeneğinde
+bunlar gösterilmiyor.
+
+Son tarihler: beyan **1 Şubat 2027**, Play'in AEA/UK pazaryeri modeli
+**1 Mart 2027**. Beyan edilmezse uygulama güncellemeleri engellenir ve uygulamalar
+dünya genelinde kaldırılır.
+
 
